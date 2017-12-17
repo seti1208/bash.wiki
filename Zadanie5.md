@@ -11,8 +11,11 @@
 
 `awk 'BEGIN {P=NF}; {if ($0 != P) {print $0; P=$0}}' new_file`
 
-awk3
+
  3. Jesli chcemy policzyc ilosc lini danego pliku, to w AWK'u jest to tylko jedna linijka, gdy sie skorzysta z wbudowanych zmiennych, lub dwie gdy sie pisze wszystko samemu
+
+`awk 'END{ print NR }' new_file` # jeżeli bez END to pokaże każdy numer linii
+
 
 awk4
  Czesto w zyciu codzeinnym wystepuje potrzeba zliczenia ilosci obiektow
