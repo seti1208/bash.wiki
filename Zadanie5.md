@@ -24,6 +24,8 @@ awk4
 
 `awk '{ print NF }' new_file | awk '{ SUM += $1} END { print SUM }'`
 
+`awk '/[[:alpha:]]/ {print NF}' new_file | awk '{ SUM += $1} END { print SUM }'`
+
 awk5
 Podczas startu systemu sa uruchamiane pewne programy w zaleznosci od poziomu startu. Zadanie polega na stwierdzeniu na jakim poziomie  startuje system i ile uruchamia programow
 
