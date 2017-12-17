@@ -10,9 +10,7 @@
 awk2 
 Poprzednio wykasowalismy wszystkie puste linie, jednak czasem linie puste moga sie przydac aby oddzielic jeden blok od drugiego, jednak zwykle do tego celu wystarcza jedna linia separujaca. Ponizszy przykladowy programik pozostawia tylko po jednej pustej lini pomiedzy blokami
 
-`awk 'BEGIN {P=""}; {if ( != P) {print ; P=}}' new_file`
-
-`awk 'BEGIN {P=NF}; {if ( != P) {print ; P=}}' new_file`
+`awk 'BEGIN {P=NF}; {if ($0 != P) {print $0; P=$0}}' new_file`
 
 awk3
 # Jesli chcemy policzyc ilosc lini danego pliku, to w AWK'u jest to
