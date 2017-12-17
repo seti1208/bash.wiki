@@ -22,6 +22,8 @@ awk4
  AWK nadaje sie jak nie mozna lepiej do zliczania ilosci wystapien slow 
  w podanym pliku
 
+`awk '{ print NF }' new_file | awk '{ SUM += $1} END { print SUM }'`
+
 awk5
 Podczas startu systemu sa uruchamiane pewne programy w zaleznosci od poziomu startu. Zadanie polega na stwierdzeniu na jakim poziomie  startuje system i ile uruchamia programow
 
