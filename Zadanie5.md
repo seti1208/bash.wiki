@@ -12,21 +12,15 @@
 `awk 'BEGIN {P=NF}; {if ($0 != P) {print $0; P=$0}}' new_file`
 
 awk3
-# Jesli chcemy policzyc ilosc lini danego pliku, to w AWK'u jest to
-# tylko jedna linijka, gdy sie skorzysta z wbudowanych zmiennych, lub
-# dwie gdy sie pisze wszystko samemu
+ 3. Jesli chcemy policzyc ilosc lini danego pliku, to w AWK'u jest to tylko jedna linijka, gdy sie skorzysta z wbudowanych zmiennych, lub dwie gdy sie pisze wszystko samemu
 
 awk4
-# Czesto w zyciu codzeinnym wystepuje potrzeba zliczenia ilosci obiektow
-# AWK nadaje sie jak nie mozna lepiej do zliczania ilosci wystapien slow 
-# w podanym pliku
+ Czesto w zyciu codzeinnym wystepuje potrzeba zliczenia ilosci obiektow
+ AWK nadaje sie jak nie mozna lepiej do zliczania ilosci wystapien slow 
+ w podanym pliku
 
 awk5
-# Podczas startu systemu sa uruchamiane pewne programy w zaleznosci
-# od poziomu startu. Zadanie polega na stwierdzeniu na jakim poziomie 
-# startuje system i ile uruchamia programow
+Podczas startu systemu sa uruchamiane pewne programy w zaleznosci od poziomu startu. Zadanie polega na stwierdzeniu na jakim poziomie  startuje system i ile uruchamia programow
 
 awk6
-# AWK moze sie przydac nie tylko do przetwarzania tekstu, umie on rowniez
-# dosc dobrze liczyc. Jest w stanie np. stwierdzic czy podany rok jest 
-# przechodni czy nie
+ AWK moze sie przydac nie tylko do przetwarzania tekstu, umie on rowniez dosc dobrze liczyc. Jest w stanie np. stwierdzic czy podany rok jest przechodni czy nie
