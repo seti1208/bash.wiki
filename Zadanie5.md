@@ -17,8 +17,7 @@
 `awk 'END{ print NR }' new_file` # jeżeli bez END to pokaże każdy numer linii
 
 
-awk4
- Czesto w zyciu codzeinnym wystepuje potrzeba zliczenia ilosci obiektow
+ 4. Często w zyciu codzeinnym wystepuje potrzeba zliczenia ilosci obiektow
  AWK nadaje sie jak nie mozna lepiej do zliczania ilosci wystapien slow 
  w podanym pliku
 
@@ -26,8 +25,10 @@ awk4
 
 `awk '/[[:alpha:]]/ {print NF}' new_file | awk '{ SUM += $1} END { print SUM }'`
 
-awk5
-Podczas startu systemu sa uruchamiane pewne programy w zaleznosci od poziomu startu. Zadanie polega na stwierdzeniu na jakim poziomie  startuje system i ile uruchamia programow
+4. Podczas startu systemu sa uruchamiane pewne programy w zaleznosci od poziomu startu. Zadanie polega na stwierdzeniu na jakim poziomie  startuje system i ile uruchamia programow
+
+_W przestarzałych linuxach używałam komand chkconfig który zwraca nazwy serwisów i kolumny poziomu startu oraz "xinetd based services" z wartoście on/off  _
+`chkconfig --list`
 
 awk6
  AWK moze sie przydac nie tylko do przetwarzania tekstu, umie on rowniez dosc dobrze liczyc. Jest w stanie np. stwierdzic czy podany rok jest przechodni czy nie
